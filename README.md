@@ -51,6 +51,4 @@ A full-stack fitness analysis web application that analyzes user fitness data an
 ## Connect With Me
 LinkedIn: www.linkedin.com/in/ali-haider-262837394
 
-GitHub: https://github.com/Theworkaholicali
-
 E-mail: theworkaholicali@gmail.com
